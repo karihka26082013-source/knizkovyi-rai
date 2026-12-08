@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Книжковий рай</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #fff5f5;
+    color: #593d46;
+}
+
+header {
+    background: #d9a7b0;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #f2d6dc;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #754c5b;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+main {
+    padding: 30px;
+    text-align: center;
+}
+
+.books {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.book {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 4px 10px #e5c5ce;
+}
+
+.book h3 {
+    color: #b56c82;
+}
+
+button {
+    background: #c98599;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #d9a7b0;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📖 Книжковий рай</h1>
+    <p>Світ, де кожна сторінка — нова пригода!</p>
+</header>
+
+<nav>
+    <a href="#home">Головна</a>
+    <a href="#books">Книги</a>
+    <a href="#about">Про нас</a>
+</nav>
+
+<main id="home">
+
+    <h2>Ласкаво просимо!</h2>
+    <p>Відкрий для себе чарівний світ літератури.</p>
+
+    <h2 id="books">Наші улюблені книги</h2>
+
+    <div class="books">
+
+        <div class="book">
+            <h3>📕 Романтика</h3>
+            <p>Історії про кохання, почуття та мрії.</p>
+            <button onclick="alert('Тут зібрані романтичні книги!')">
+                Переглянути
+            </button>
+        </div>
+
+        <div class="book">
+            <h3>📗 Фантастика</h3>
+            <p>Магія, пригоди та неймовірні світи.</p>
+            <button onclick="alert('Тут зібрані фантастичні книги!')">
+                Переглянути
+            </button>
+        </div>
+
+        <div class="book">
+            <h3>📘 Детективи</h3>
+            <p>Таємниці, загадки та несподівані розв'язки.</p>
+            <button onclick="alert('Тут зібрані детективи!')">
+                Переглянути
+            </button>
+        </div>
+
+    </div>
+
+    <h2 id="about">Про наш сайт</h2>
+    <p>
+        «Книжковий рай» — місце для тих,
+        хто любить читати, мріяти та відкривати нове.
+    </p>
+
+</main>
+
+<footer>
+    <p>© 2026 Книжковий рай. Світ починається з книги! ♡</p>
+</footer>
+
+</body>
+</html>
